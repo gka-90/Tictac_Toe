@@ -82,14 +82,3 @@ SwiftUI
 MVVM-style structure
 
 State & reactive UI patterns
-
-License
-
-MIT License. Feel free to modify and build upon the project.
-
-If you want:
- a more advanced README (badges, GIFs, architecture diagrams)
- a step-by-step explanation of the code
- a version tailored for a resume/portfolio showcase
-
-Just tell me.
